@@ -1,0 +1,22 @@
+| Feature| Multi-stage Deep Learning Approach for Comprehensive Lung Disease Classification | RespiraVision (Proposed System) |
+| Chest X-ray Based Diagnosis                    | ✅                                                        | ✅                               
+| Deep Learning Based                            | ✅                                                        | ✅                               
+| Multi-stage Architecture                       | ✅           	                                     | ✅                               
+| Multiple Disease Detection                     | ✅                                                        | ✅                               
+| COVID-19 Detection                             | Partial                                                   | ✅                               
+| Pneumonia Detection                            | ✅                                                        | ✅                               
+| Pneumothorax Detection                         | Partial                                                    | ✅                               
+| Pleural Effusion Detection                     | Partial                                                    | ✅                               
+| Tuberculosis Detection                         | ❌                                                         | ✅                               
+| Lung Segmentation                              | ❌                                                         | ✅ U-Net                         
+| Disease-Specific Specialist Models             | ❌                                                         | ✅                               
+| Explainable AI (Grad-CAM)                      | Limited                                                    | ✅                               
+| Severity Assessment                            | ❌                                                         | ✅                               
+| Affected Lung Percentage Calculation           | ❌                                                         | ✅                               
+| Severity Categorization (Mild/Moderate/Severe) | ❌                                                         | ✅                               
+| Automated Clinical Report Generation           | ❌                                                         | ✅                               
+| Patient Information Integration                | ❌                                                         | ✅                               
+| Streamlit-Based Clinical Interface             | ❌                                                         | ✅                               
+| End-to-End Deployment                          | ❌                                                         | ✅                               
+| Multi-label Disease Detection                  | Limited                                                    | ✅                               
+| Clinical Decision Support                      | ❌                                                         | ✅           
