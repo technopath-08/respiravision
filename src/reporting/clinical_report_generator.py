@@ -11,7 +11,7 @@ from reportlab.platypus import (
     SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle, Image as RLImage
 )
 
-BASE_DIR = r"D:\MCA\4th Sem\Final Year Project\RespiraVision"
+BASE_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 
 REPORT_OUTPUT_DIR = os.path.join(
     BASE_DIR,

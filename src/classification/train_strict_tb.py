@@ -17,7 +17,7 @@ from src.utils.trainer_binary import train_one_epoch, validate
 RUN_ID = datetime.now().strftime("%Y%m%d_%H%M%S")
 
 # ---------------- PATHS ----------------
-BASE_DIR = r"D:\MCA\4th Sem\Final Year Project\RespiraVision"
+BASE_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 
 DATASET_DIR = os.path.join(
     BASE_DIR,
@@ -30,7 +30,7 @@ CSV_PATH = os.path.join(DATASET_DIR, "data.csv")
 
 META_DIR = os.path.join(BASE_DIR, "datasets/metadata")
 
-BASE_MODEL_DIR = r"D:\MCA\4th Sem\Final Year Project\RespiraVision\models"
+BASE_MODEL_DIR = r"os.path.join(BASE_DIR, "models")"
 
 BEST_DIR = os.path.join(BASE_MODEL_DIR, "checkpoints", "strict_tb", "best")
 EPOCH_DIR = os.path.join(BASE_MODEL_DIR, "checkpoints", "strict_tb", "epochs")

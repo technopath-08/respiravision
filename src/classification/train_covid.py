@@ -17,11 +17,11 @@ from src.utils.trainer_binary import train_one_epoch, validate
 RUN_ID = datetime.now().strftime("%Y%m%d_%H%M%S")
 
 METADATA_DIR = (
-    r"D:\MCA\4th Sem\Final Year Project\RespiraVision"
+    r"os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))"
     r"\datasets\metadata\robust_covid_v2"
 )
 
-BASE_MODEL_DIR = r"D:\MCA\4th Sem\Final Year Project\RespiraVision\models"
+BASE_MODEL_DIR = r"os.path.join(BASE_DIR, "models")"
 
 BEST_DIR = os.path.join(BASE_MODEL_DIR, "checkpoints", "robust_covid_v2", "best")
 EPOCH_DIR = os.path.join(BASE_MODEL_DIR, "checkpoints", "robust_covid_v2", "epochs")

@@ -21,7 +21,7 @@ random.seed(SEED)
 # =========================================================
 
 BASE_DIR = (
-    r"D:\MCA\4th Sem\Final Year Project"
+    r"os.path.dirname(os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..")))"
     r"\RespiraVision"
 )
 

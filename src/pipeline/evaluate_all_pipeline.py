@@ -6,7 +6,7 @@ import csv
 import subprocess
 from datetime import datetime
 
-BASE_DIR = r"D:\MCA\4th Sem\Final Year Project\RespiraVision"
+BASE_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 
 PIPELINE_CMD = [
     sys.executable,

@@ -54,7 +54,7 @@ IMG_SIZE = 224
 # BASE PATH
 # =====================================================
 
-BASE_DIR = r"D:\MCA\4th Sem\Final Year Project\RespiraVision"
+BASE_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 
 
 # =====================================================

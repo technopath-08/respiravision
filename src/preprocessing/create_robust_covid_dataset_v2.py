@@ -16,7 +16,7 @@ from src.segmentation.unet import UNet
 SEED = 42
 random.seed(SEED)
 
-BASE_DIR = r"D:\MCA\4th Sem\Final Year Project\RespiraVision"
+BASE_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 
 IMG_SIZE = 256
 

@@ -50,7 +50,7 @@ def main():
     model = get_densenet121()
 
     CHECKPOINT_DIR = (
-        r"D:\MCA\4th Sem\Final Year Project\RespiraVision"
+        r"os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))"
         r"\models\checkpoints\robust_covid\best"
     )
 
@@ -77,7 +77,7 @@ def main():
 
     # ---------------- LOAD TEST DATA ----------------
     META_PATH = (
-        r"D:\MCA\4th Sem\Final Year Project\RespiraVision"
+        r"os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))"
         r"\datasets\metadata\robust_covid"
     )
     test_df = pd.read_csv(os.path.join(META_PATH, "test.csv"))

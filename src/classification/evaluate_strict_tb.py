@@ -30,7 +30,7 @@ from src.models.densenet import get_densenet121
 
 RUN_ID = datetime.now().strftime("%Y%m%d_%H%M%S")
 
-BASE_DIR = r"D:\MCA\4th Sem\Final Year Project\RespiraVision"
+BASE_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 
 META_DIR = os.path.join(
     BASE_DIR,
